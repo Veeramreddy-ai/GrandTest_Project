@@ -1,49 +1,87 @@
-.id{
-    /* background-color: aqua; */
-    text-align: center;
-    font-size: 2.5rem;
-    color: black;
+.card-container {
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+    padding: 20px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    /* background-color: #a000f0; */
 }
 
-.para{
+.card {
+    background: white;
+    width: 300px;
+    height: 450px;
+    border-radius: 25px;
+    overflow: hidden;
     text-align: center;
-    font-size: 1.1rem;
+    box-shadow: 10px 10px 10px rgba(0,0,0,0.2);
+    padding-bottom: 25px;
 }
 
-.btn{
-    background-color: yellow;
-    border-radius: 20px;
+
+.id {
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    font-weight: bold;
+    color: white;
+    
+    border-bottom-left-radius: 70%;
+    border-bottom-right-radius: 70% ;
+    /* margin-bottom: 20px; */
+}
+
+.para {
+
+    color: #555;
+    font-size: 16px;
+    padding: 10px;
+    /* padding: 10px; */
+    line-height: 1.6;
+    height: 120px;
+}
+
+.btn {
+    border: none;
     padding: 10px 25px;
-    text-align: center;
-    margin-left: 25%;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    margin-top: 70px;
+    cursor: pointer;
+    /* margin-top: 55px; */
+    transition: transform 0.2s;
 }
 
-body{
-    background: linear-gradient(purple,red);
+.btn:hover {
+    transform: scale(1.05);
 }
 
-.container{
-    height: 100%;
-    margin-top: 50%;
+.color-1 {
+    
+    background-color: #ffb100;
+    
+}
+.color-2 {
+    background-color: #e61b6b;
+}
+.color-3 {
+    background-color: #a000f0; 
 }
 
-@media (max-screen: 1000px) {
-    .container{
+body {
+  background: linear-gradient(to right, #F19253, #E0649C, #D74FB6, #C82CDF, blue);
+}
+
+@media (min-width:0px) and (max-width:848px){
+    .card-container{
         display: flex;
-        flex-direction: column;
+          width: 100%;
+         align-items: center;
+         flex-direction: column;
     }
 }
 
-
-
-/* .circle{
-    width: 300px;
-    height: 300px;
-    background-color: yellow;
-    border-radius: 50%;
-    position: absolute;
-    top: 0px;
-    bottom: 200px;
-    overflow: hidden;
-    margin-top: 0px;
-} */
