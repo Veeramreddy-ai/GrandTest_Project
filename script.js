@@ -27,6 +27,7 @@ data.forEach(item => {
     <p class="para">${item.paragraph}</p>
     <button class="btn">Read More</button>
 
+
   `;
 
   card.style.border = "1px solid black";
