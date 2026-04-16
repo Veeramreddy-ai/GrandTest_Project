@@ -40,10 +40,6 @@ data.forEach(item => {
   card.style.boxShadow = "2px 2px 2px gray";
 
 
-  card.addEventListener("click", () => {
-    window.location.href = `details.html?id=${item.id}`;
-  });
-
   container.appendChild(card);
 });
 
